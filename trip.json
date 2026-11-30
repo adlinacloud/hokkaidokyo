@@ -9,7 +9,7 @@
       "label": "Day 1 · Asahikawa / Biei",
       "activities": [
         {
-          "time": "08:15",
+          "time": "08:40",
           "name": "Arrival",
           "notes": ""
         },
@@ -19,29 +19,31 @@
           "notes": ""
         },
         {
-          "time": "",
+          "time": "10:30",
           "name": "Take rapid airport train to sapporo station",
           "notes": ""
         },
         {
           "time": "",
-          "name": "Breakfast//must arrive at sapporo station by 10.15am",
+          "name": "Breakfast//Try arrive at sapporo station by 10.15am",
           "notes": "Eat maggie or Kembara food"
         },
         {
-          "time": "11:00",
+          "time": "11:00/11:30",
           "name": "Take lilac-kamui to Asahikawa station",
-          "notes": "get reserved seat; boleh makan dalam train ni"
+          "notes": "Get reserved seat; boleh makan dalam train ni"
         },
         {
-          "time": "12:30",
+          "time": "12:45",
           "name": "Get rental car",
-          "notes": "500m from station"
+          "notes": "NIPPON Rent-A-Car"
+          "mapUrl": "https://maps.app.goo.gl/yTLyk6ZEBiEHhmcQ7"
         },
         {
-          "time": "",
-          "name": "Pray before start journey",
-          "notes": "or can pray at zoo"
+          "time": "13:00",
+          "name": "Pray at Masjid Nusantara Asahikawa",
+          "notes": "Can pray at zoo if time is tight"
+          "mapUrl": "https://maps.app.goo.gl/zmLuAhjp66fJezga6"
         },
         {
           "time": "14:00",
@@ -50,35 +52,22 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Asahiyama+Zoo"
         },
         {
-          "time": "",
-          "name": "Shirogane Biruke (optional)",
-          "notes": "rest area/souvenir shop",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shirogane+Biruke"
+          "time": "15:30",
+          "name": "Seven Stars Tree",
+          "notes": "Photo Checkpoint",
+          "mapUrl": "https://maps.app.goo.gl/xAwBoUNWp3FzYtQKA"
         },
         {
-          "time": "17:15",
-          "name": "Blue Pond Illumination",
-          "notes": "",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Blue+Pond+Illumination"
-        },
-        {
-          "time": "",
+          "time": "16:00",
           "name": "Check in&rest",
-          "notes": ""
-        }
-      ]
-    },
+          "notes": "Isha' will be around 17:37",
+          "mapUrl": "https://maps.app.goo.gl/nqJkaCJ4ojyoJhX36"
+        },
     {
       "label": "Day 2 · Biei / Furano",
       "activities": [
         {
-          "time": "08:30",
-          "name": "Seven Stars Tree",
-          "notes": "Photo checkpoint",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Seven+Stars+Tree"
-        },
-        {
-          "time": "",
+          "time": "8:00",
           "name": "Mild Seven Hill viewpoint",
           "notes": "Photo checkpoint",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mild+Seven+Hill+viewpoint"
@@ -90,44 +79,51 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ken+%26+Mary+Tree"
         },
         {
-          "time": "",
-          "name": "shisikai no oka",
-          "notes": "Snow mobile/Snowrafting; 1,800yen",
+          "time": "9:30",
+          "name": "Shisikai no oka",
+          "notes": "Snowrafting",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=shisikai+no+oka"
         },
-        {
-          "time": "",
-          "name": "Shirahige Falls",
-          "notes": "",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shirahige+Falls"
-        },
-        {
-          "time": "",
-          "name": "lunch at nepal dining",
-          "notes": ""
-        },
-        {
-          "time": "",
+         {
+          "time": "11:00",
           "name": "Farm Tomita",
-          "notes": "ada prayer room;close at 4pm",
+          "notes": "ada prayer room",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Farm+Tomita"
         },
         {
+          "time": "12:30",
+          "name": "Furano Cheese Factory",
+          "notes": "Eat Cheese Pizza and Hokkaido Ice Cream",
+          "mapUrl": "https://maps.app.goo.gl/s3XK1FueFsvf59dLA"
+        },
+        {
+          "time": "14:00",
+          "name": "Ningle Terrace",
+          "notes": ""         
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ningle+Terrace"
+        },
+         {
           "time": "",
-          "name": "furano kan kan mura (optional)",
+          "name": "Furano kan kan mura (optional)",
           "notes": "",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=furano+kan+kan+mura"
         },
         {
-          "time": "",
-          "name": "Ningle Terrace (optional)",
+          "time": "15:30",
+          "name": "Shirahige Falls",
           "notes": "",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ningle+Terrace"
+          "mapUrl": "https://maps.app.goo.gl/hjx3LEdVtok4e25Z7"
+        },
+          {
+          "time": "16:00",
+          "name": "Shirogane Blue Pond",
+          "notes": "",
+          "mapUrl": "https://maps.app.goo.gl/8WDdyPHynMEaxTfFA"
         },
         {
           "time": "17:00",
-          "name": "Balik",
-          "notes": ""
+          "name": "Rest&Dinner",
+          "notes": "https://maps.app.goo.gl/BAgqHrdY6LzcEYH46"
         }
       ]
     },
@@ -145,26 +141,21 @@
           "notes": ""
         },
         {
-          "time": "11:00",
+          "time": "",
           "name": "Asahiyama Zoo(if tak sempat day1)",
           "notes": "penguin parade is at 11.30am",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Asahiyama+Zoo%28if+tak+sempat+day1%29"
         },
         {
           "time": "",
-          "name": "Pray at Masjid Nusantara Asahikawa",
+          "name": "Pray at Asahikawa Masjid",
           "notes": "",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pray+at+Masjid+Nusantara+Asahikawa"
+          "mapUrl": "https://maps.app.goo.gl/Qk4gJB5j9VXKRpQa7"
         },
         {
-          "time": "",
-          "name": "Drop bag at Asahikawa Station",
-          "notes": ""
-        },
-        {
-          "time": "13:30",
+          "time": "12:30",
           "name": "return car",
-          "notes": "Times Car Rental"
+          "notes": "NIPPON Rent a car"
         },
         {
           "time": "",
