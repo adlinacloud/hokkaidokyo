@@ -563,7 +563,7 @@
   "bookings": [
     {
       "label": "Flight 1 · Kuala Lumpur → Sapporo",
-      "details": "3 Jan 2027 | AirAsia D7 550 | KUL → CTS | Departure: 12:20 AM (MYT) | Arrival: 7:55 AM (JST)"
+      "details": "3 Jan 2027 | AirAsia D7 550 | KUL → CTS | Departure: 12:05 AM (MYT) | Arrival: 8:40 AM (JST)"
     },
     {
       "label": "Hotel 1 · Biei, Hokkaido",
@@ -575,7 +575,7 @@
     },
     {
       "label": "Flight 2 · Sapporo → Tokyo",
-      "details": "7 Jan 2027 | ANA NH 70 | CTS → HND | Departure: 3:30 PM (JST) | Arrival: 5:15 PM (JST)"
+      "details": "7 Jan 2027 | ANA NH 70 | CTS → HND | Departure: 4:30 PM (JST) | Arrival: 6:15 PM (JST)"
     },
     {
       "label": "Hotel 3 · Fujikawaguchiko, Yamanashi",
@@ -587,7 +587,7 @@
     },
     {
       "label": "Flight 3 · Tokyo → Kuala Lumpur",
-      "details": "12 Jan 2027 | AirAsia D7 523 | HND → KUL | Departure: 10:55 PM (JST) | Arrival: 6:50 AM (MYT, 13 Jan 2027)"
+      "details": "11 Jan 2027 | AirAsia D7 523 | HND → KUL | Departure: 11:55 PM (JST) | Arrival: 6:50 AM (MYT, 12 Jan 2027)"
     }
   ]
 }
