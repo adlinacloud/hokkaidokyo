@@ -299,6 +299,12 @@
           "notes": "Breakfast here, Donburi Chaya//Halal Wagyu Shinjuku-Tei",
           "mapUrl": "https://maps.app.goo.gl/pdSZ6EpBQN6SBPoQA"
         },
+                {
+          "time": "10:15",
+          "name": "Sapporo Clock Tower",
+          "notes": "Photo checkpoint",
+          "mapUrl": "https://maps.app.goo.gl/pdSZ6EpBQN6SBPoQA"
+        },
         {
           "time": "12:00",
           "name": "Take train to CTS airport",
