@@ -145,8 +145,14 @@
         {
           "time": "",
           "name": "Asahiyama Zoo(if tak sempat day1)",
-          "notes": "penguin parade is at 11.30am",
+          "notes": "penguin parade will be at 11.30am",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Asahiyama+Zoo%28if+tak+sempat+day1%29"
+        },
+        {
+          "time": "",
+          "name": "Kamui Ski Links",
+          "notes": "Around 1 hour from Biei Airbnb",
+          "mapUrl": "https://maps.app.goo.gl/TM2kXq1xVHL6FR9a8"
         },
         {
           "time": "",
@@ -156,7 +162,7 @@
         },
         {
           "time": "12:30",
-          "name": "return car",
+          "name": "Return car",
           "notes": "NIPPON Rent a car"
         },
         {
@@ -167,7 +173,7 @@
         },
         {
           "time": "",
-          "name": "Check In",
+          "name": "Check In/Store Luggage at Airbnb",
           "notes": ""
         },
         {
@@ -177,8 +183,18 @@
         },
         {
           "time": "",
-          "name": "Explore Susukino Area+Tanukikoji shopping district",
-          "notes": ""
+          "name": "Explore Susukino Area",
+          "notes": "Take picture at Nikka Beer Sign"
+        },
+            {
+          "time": "",
+          "name": "Tanukikoji shopping district",
+          "notes": "Mega Don Quijote"
+        },
+            {
+          "time": "",
+          "name": "Odori Park",
+          "notes": "Sapporo TV Tower"
         },
         {
           "time": "18:00",
@@ -202,58 +218,71 @@
           "notes": "",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Photo+Spot+at+Asari+Station"
         },
-        {
-          "time": "",
-          "name": "Stop at Minami-Otaru station",
-          "notes": ""
-        },
-        {
-          "time": "",
-          "name": "Otaru Steam Clock",
-          "notes": "&music box museum",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Otaru+Steam+Clock"
-        },
-        {
-          "time": "",
-          "name": "Sakaimachi street(optional)",
-          "notes": "Le Tao&Royce Shop",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sakaimachi+street"
-        },
-        {
-          "time": "",
-          "name": "Snoppy Cha-Ya",
-          "notes": "Photo Stop",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Snoppy+Cha-Ya"
-        },
-        {
-          "time": "",
-          "name": "Miffy Cafe Otaru",
-          "notes": "Souvenir",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Miffy+Cafe+Otaru"
-        },
-        {
-          "time": "14:00",
-          "name": "Eat&Pray at Donburi Cahaya",
-          "notes": "11.30am-3.30pm"
-        },
-        {
-          "time": "",
-          "name": "Otaru Canal",
-          "notes": "",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Otaru+Canal"
-        },
-        {
-          "time": "",
-          "name": "Otaru Station",
-          "notes": "walk/take taxi from otaru canal",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Otaru+Station"
-        },
+{
+  "time": "",
+  "name": "Minami-Otaru Station",
+  "notes": "Arrive. Walk to Steam Clock",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Minami-Otaru+Station"
+},
+{
+  "time": "",
+  "name": "Otaru Steam Clock",
+  "notes": "Music box museum nearby",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Otaru+Steam+Clock"
+},
+{
+  "time": "",
+  "name": "Sakaimachi street (optional)",
+  "notes": "Walk toward the canal. Le Tao & Royce shop. Japanese Matcha Sweets",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sakaimachi+street"
+},
+{
+  "time": "",
+  "name": "Snoopy Cha-Ya",
+  "notes": "Photo stop",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Snoopy+Cha-Ya"
+},
+{
+  "time": "",
+  "name": "Miffy Cafe Otaru",
+  "notes": "Souvenir",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Miffy+Cafe+Otaru"
+},
+{
+  "time": "13:00",
+  "name": "Eat at Donburi Cahaya",
+  "notes": "11.30am-3.30pm"
+},
+{
+  "time": "",
+  "name": "Otaru Canal",
+  "notes": "Photos. Then take taxi to the mosque (uphill)",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Otaru+Canal"
+},
+{
+  "time": "",
+  "name": "Masjid Al Noor Otaru",
+  "notes": "Afternoon prayer. ~12 min walk to Otaru Station",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Otaru+Mosque+5+Chome-4-27+Inaho+Otaru"
+},
+{
+  "time": "",
+  "name": "Sankaku Market",
+  "notes": "Next to station. Seafood & snacks, check closing time",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sankaku+Market+Otaru"
+},
+{
+  "time": "",
+  "name": "Otaru Station",
+  "notes": "Depart",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Otaru+Station"
+},
         {
           "time": "15:45",
           "name": "Mt. Moiwa Ropeway",
           "notes": "if tak sempat pergi esok pagi",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mt.+Moiwa+Ropeway"
-        }
+        } 
       ]
     },
     {
@@ -266,9 +295,9 @@
         },
         {
           "time": "10:15",
-          "name": "Mt Moiwa Ropeway",
-          "notes": "Open at 10.10a,",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mt+Moiwa+Ropeway"
+          "name": "Nijo Market",
+          "notes": "Breakfast here, Donburi Chaya//Halal Wagyu Shinjuku-Tei",
+          "mapUrl": "https://maps.app.goo.gl/pdSZ6EpBQN6SBPoQA"
         },
         {
           "time": "12:00",
@@ -302,7 +331,7 @@
       "activities": [
         {
           "time": "09:00",
-          "name": "pickup rent car",
+          "name": "Pickup rent car",
           "notes": ""
         },
         {
@@ -352,12 +381,12 @@
         },
         {
           "time": "08:00",
-          "name": "return car",
+          "name": "Return car",
           "notes": ""
         },
         {
           "time": "09:00",
-          "name": "wait for train",
+          "name": "Wait for train",
           "notes": ""
         },
         {
@@ -412,17 +441,17 @@
         },
         {
           "time": "",
-          "name": "check in homestay",
+          "name": "Check in Airbnb",
           "notes": ""
         },
         {
           "time": "",
-          "name": "rest",
+          "name": "Rest",
           "notes": ""
         },
         {
           "time": "",
-          "name": "tokyo tower night view",
+          "name": "Tokyo tower night view",
           "notes": "",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=tokyo+tower+night+view"
         }
