@@ -341,42 +341,47 @@
       "label": "Day 6 · Mount Fuji",
       "activities": [
         {
-          "time": "09:00",
+          "time": "08:30",
           "name": "Pickup rent car",
           "notes": ""
         },
         {
-          "time": "10:00",
-          "name": "Arakurayama Sengen Park; Chureito Pagoda",
-          "notes": "",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arakurayama+Sengen+Park%3B+Chureito+Pagoda"
+          "time": "9:45",
+          "name": "Shimoyoshida Honcho Street",
+          "notes": "Park at 富士吉田市営宮川橋南駐車場",
+          "mapUrl": "https://maps.app.goo.gl/DdTuUKtNivD2vZqFA"
+        },
+        {
+          "time": "11:00",
+          "name": "Hikawa Clock Shop",
+          "notes": "Photo spot",
+          "mapUrl": "https://maps.app.goo.gl/GVq1nuYmty5ESCda6"
         },
         {
           "time": "11:30",
-          "name": "Shimoyoshida Honcho Street",
-          "notes": "",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shimoyoshida+Honcho+Street"
+          "name": "Shimoyoshida Station",
+          "notes": "Photo spot",
+          "mapUrl": "https://maps.app.goo.gl/9n9W1vJs4PXKEnFKA"
         },
         {
-          "time": "",
+          "time": "12:00",
+          "name": "Oishi Park",
+          "notes": "Photo spot",
+          "mapUrl": "https://maps.app.goo.gl/vpLBU7mSpHYr4CZd7"
+        },
+        {
+          "time": "13:00",
           "name": "Fujikawaguchiko Masjid",
           "notes": "Prayer&Lunch",
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fujikawaguchiko+Masjid"
         },
         {
-          "time": "",
-          "name": "Fuji-Q Highland",
-          "notes": "",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fuji-Q+Highland"
-        },
+          "time": "15:00",
+          "name": "Gotemba Premium Outlet",
+          "notes": "Close at 8pm",
+          "mapUrl": "https://maps.app.goo.gl/DH6a3u7Ubc2bw2cRA"
         {
-          "time": "",
-          "name": "Oishi Park",
-          "notes": "",
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=Oishi+Park"
-        },
-        {
-          "time": "17:00",
+          "time": "18:00",
           "name": "Balik Rehat",
           "notes": ""
         }
@@ -397,7 +402,7 @@
         },
         {
           "time": "09:00",
-          "name": "Wait for train",
+          "name": "Wait for bus",
           "notes": ""
         },
         {
