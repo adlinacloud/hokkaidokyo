@@ -318,15 +318,20 @@
         {
           "time": "18:30",
           "name": "Arrive at haneda",
-          "notes": ""
+          "notes": "Go to Arrival Lobby (1F) to find limousine bus ticket machine"
         },
         {
-          "time": "21:15",
+          "time": "19:30",
           "name": "Haneda to Shinjuku Station to Fuji",
-          "notes": ""
+          "notes": "Take Shinjuku Expressway Bus Terminal (バスタ新宿), bus stop No.5"
+        },
+          {
+          "time": "20:15",
+          "name": "Arrive at Busta Shinjuku",
+          "notes": "Go to 4th Floor to Kawaguchiko"
         },
         {
-          "time": "23:30",
+          "time": "23:15",
           "name": "Arrive at Fuji",
           "notes": ""
         }
